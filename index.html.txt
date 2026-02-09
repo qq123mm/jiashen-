@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>家臣集團 | Jiashen Group</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&display=swap');
+        body { font-family: 'Noto Sans TC', sans-serif; }
+        .gradient-text {
+            background: linear-gradient(90deg, #ea580c, #f97316);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-slate-50">
+
+    <nav class="flex items-center justify-between p-6 bg-white shadow-sm sticky top-0 z-50">
+        <div class="flex items-center gap-3">
+            <div class="w-10 h-10 bg-orange-600 rounded-lg flex items-center justify-center text-white font-bold text-xl shadow-lg">家</div>
+            <div>
+                <h1 class="text-xl font-black tracking-tighter text-slate-800">家臣集團</h1>
+                <p class="text-[10px] text-orange-600 font-mono tracking-widest uppercase font-bold">Jiashen Tech Group</p>
+            </div>
+        </div>
+        <div class="hidden md:flex gap-8 text-sm font-bold text-slate-600">
+            <a href="#edu" class="hover:text-orange-600 transition">會考診斷</a>
+            <a href="#auto" class="hover:text-orange-600 transition">企業自動化</a>
+            <button onclick="openAdmin()" class="bg-slate-900 text-white px-5 py-2 rounded-full hover:bg-orange-600 transition">管理登入</button>
+        </div>
+    </nav>
+
+    <section class="max-w-6xl mx-auto py-24 px-6 text-center">
+        <h2 class="text-5xl md:text-7xl font-black text-slate-900 mb-6 leading-tight">
+            用 AI 賦能 <br><span class="gradient-text">學習與商業</span>
+        </h2>
+        <p class="text-lg text-slate-500 max-w-2xl mx-auto mb-10">
+            家臣集團：深耕教育數據，引領企業自動化革命。
+        </p>
+        <div class="flex flex-wrap justify-center gap-4">
+            <button class="px-8 py-4 bg-orange-600 text-white font-bold rounded-2xl shadow-xl hover:scale-105 transition">開始診斷</button>
+            <button class="px-8 py-4 bg-white text-slate-900 font-bold rounded-2xl border border-slate-200 hover:bg-slate-50 transition">了解 B2B 整合</button>
+        </div>
+    </section>
+
+    <div id="content-grid" class="max-w-6xl mx-auto px-6 py-10 grid md:grid-cols-2 gap-8">
+        <div id="edu" class="bg-white p-8 rounded-3xl border border-slate-100 shadow-xl hover:translate-y-[-5px] transition duration-300">
+            <span class="text-4xl">🎓</span>
+            <h3 class="text-2xl font-bold mt-4 mb-2 text-slate-800">家臣會考戰士</h3>
+            <p class="text-slate-500 mb-6 leading-relaxed">利用 AI 診斷學生的知識盲點，不再盲目刷題。數據化您的學習歷程。</p>
+            <div class="flex gap-2">
+                <span class="px-3 py-1 bg-orange-50 text-orange-600 text-xs font-bold rounded-md">AI 弱點分析</span>
+                <span class="px-3 py-1 bg-orange-50 text-orange-600 text-xs font-bold rounded-md">精準練習</span>
+            </div>
+        </div>
+        <div id="auto" class="bg-slate-900 p-8 rounded-3xl text-white shadow-xl hover:translate-y-[-5px] transition duration-300">
+            <span class="text-4xl">🤖</span>
+            <h3 class="text-2xl font-bold mt-4 mb-2">企業自動化系統</h3>
+            <p class="text-slate-400 mb-6 leading-relaxed">串接 AI 工作流，讓繁瑣的行政、修圖、文案工作全自動化。</p>
+            <div class="flex gap-2">
+                <span class="px-3 py-1 bg-slate-800 text-slate-300 text-xs font-bold rounded-md">B2B 整合</span>
+                <span class="px-3 py-1 bg-slate-800 text-slate-300 text-xs font-bold rounded-md">節省成本</span>
+            </div>
+        </div>
+    </div>
+
+    <footer class="text-center py-20 text-slate-400 text-sm">
+        <p>© 2026 家臣集團 Jiashen Group. 全力支援董事長夢想.</p>
+    </footer>
+
+    <script>
+        function openAdmin() {
+            alert('董事長好！正在進入家臣集團後端管理系統...');
+            // 這裡未來可以跳轉到 admin.html
+        }
+    </script>
+</body>
+</html>
